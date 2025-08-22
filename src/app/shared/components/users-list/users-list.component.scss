@@ -1,0 +1,33 @@
+.user-gender {
+  padding: 20px 20px 12px 20px;
+  border-bottom: 1px solid grey;
+
+  &__text {
+    color: rgba(20, 40, 51, 1);
+    font-family: Montserrat-SemiBold;
+    font-size: 20px;
+    font-weight: 600;
+  }
+}
+
+.user-item {
+  padding: 12px 20px;
+  border-bottom: 1px solid grey;
+  display: flex;
+  flex-direction: column;
+
+  &__name {
+    color: rgba(20, 40, 51, 1);
+    font-family: Montserrat-SemiBold;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__title {
+    opacity: 0.7;
+    color: rgba(20, 40, 51, 1);
+    font-family: Montserrat-Medium;
+    font-size: 11px;
+    font-weight: 500;
+  }
+}

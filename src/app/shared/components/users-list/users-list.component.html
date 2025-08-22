@@ -1,0 +1,9 @@
+<div class="user-gender">
+  <span class="user-gender__text">{{ title }}</span>
+</div>
+@for (user of users; track user.id) {
+<div class="user-item" (click)="openUserDetailsEvent.emit(user.id)">
+  <span class="user-item__name">{{ user.firstName }} {{ user.lastName }}</span>
+  <span class="user-item__title">{{ user.email }}</span>
+</div>
+}

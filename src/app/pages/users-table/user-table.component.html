@@ -1,0 +1,22 @@
+<header class="table-header">
+  <span class="table-header__text">Company crew</span>
+</header>
+
+<main class="table-main">
+  <aside class="table-sidebar">
+    <app-users-search></app-users-search>
+    <app-users-gender-filter></app-users-gender-filter>
+    <app-users-list
+      [title]="'Male'"
+      [users]="store.maleUsers()"
+      (openUserDetailsEvent)="openUserDetailsEvent($event)"
+    ></app-users-list>
+    <app-users-list
+      [title]="'Female'"
+      [users]="store.femaleUsers()"
+      (openUserDetailsEvent)="openUserDetailsEvent($event)"
+    ></app-users-list>
+  </aside>
+
+  <p>user-details works!</p>
+</main>

@@ -1,0 +1,22 @@
+.table-header {
+  height: 64px;
+  background-color: rgba(24, 55, 73, 1);
+  padding: 20px;
+
+  &__text {
+    color: rgba(255, 255, 255, 1);
+    font-family: Montserrat-Medium;
+    font-size: 21px;
+    font-weight: 500;
+  }
+}
+
+.table-main {
+  display: grid;
+  grid-template-columns: 324px 1fr;
+  height: calc(100vh - 64px);
+}
+
+.table-sidebar {
+  border-right: 1px solid grey;
+}
